@@ -1,0 +1,60 @@
+﻿  c++oop.cpp
+C:\Users\user\source\repos\c++oop\c++oop\clsString.h(27,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsString.h(31,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsString.h(40,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsString.h(154,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsString.h(262,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsString.h(300,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsInputValidate.h(113,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsInputValidate.h(117,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\ClsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsBankClient.h(42,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsBankClient.h(131,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsBankClient.h(267,24): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsBankClient.h(276,24): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsBankClient.h(301,31): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\ClsAddNewClientScreen.h(22,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\ClsUpdateClientScreen.h(24,70): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\ClsTotalBalanceScreen.h(51,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+C:\Users\user\source\repos\c++oop\c++oop\clsUser.h(319): warning C4715: 'clsUser::Save': not all control paths return a value
+C:\Users\user\source\repos\c++oop\c++oop\clsBankClient.h(255): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\user\source\repos\c++oop\c++oop\clsBankClient.h(279): warning C4715: 'clsBankClient::withDraw': not all control paths return a value
+  All 617 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  c++oop.vcxproj -> C:\Users\user\source\repos\c++oop\x64\Release\c++oop.exe
