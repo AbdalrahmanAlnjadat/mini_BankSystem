@@ -6,7 +6,7 @@
 #include <vector>
 #include <fstream>
 #include"clsDate.h"
-
+#include"ClsUtil.h"
 using namespace std;
 class clsUser : public clsPerson
 {
@@ -28,7 +28,7 @@ private:
         vector <string> LoginRegisterDataLine = clsString::Split(Line, Seperator);
         LoginRegisterRecord.DateTime = LoginRegisterDataLine[0];
         LoginRegisterRecord.UserName = LoginRegisterDataLine[1];
-        LoginRegisterRecord.Password = LoginRegisterDataLine[2];
+        LoginRegisterRecord.Password =clsUtil::_deCryptUserNamePassword( LoginRegisterDataLine[2],2);
         LoginRegisterRecord.Permissions = stoi(LoginRegisterDataLine[3]);
 
         return LoginRegisterRecord;
@@ -40,7 +40,7 @@ private:
         string LoginRecord = "";
         LoginRecord += clsDate::GetSystemDateTimeString() + Seperator;
         LoginRecord += UserName + Seperator;
-        LoginRecord += Password + Seperator;
+        LoginRecord += clsUtil::_enCryptUserNamePassword(Password, 2) + Seperator;
         LoginRecord += to_string(Permissions);
         return LoginRecord;
     }
@@ -51,7 +51,7 @@ private:
         vUserData = clsString::Split(Line, Seperator);
 
         return clsUser(enMode::UpdateMode, vUserData[0], vUserData[1], vUserData[2],
-            vUserData[3], vUserData[4], vUserData[5], stoi(vUserData[6]));
+            vUserData[3], vUserData[4],clsUtil::_deCryptUserNamePassword(vUserData[5],2), stoi(vUserData[6]));
 
     }
     
@@ -71,6 +71,8 @@ private:
 
     }
 
+    
+
     static  vector <clsUser> _LoadUsersDataFromFile()
     {
 
@@ -89,7 +91,7 @@ private:
             {
 
                 clsUser User = _ConvertLinetoUserObject(Line);
-
+                
                 vUsers.push_back(User);
             }
 
@@ -116,8 +118,11 @@ private:
             {
                 if (U.MarkedForDeleted() == false)
                 {
-                    //we only write records that are not marked for delete.  
+                    //we only write records that are not marked for delete. 
+                    // 
+                    U.Password = clsUtil::_enCryptUserNamePassword(U.Password, 2);
                     DataLine = _ConverUserObjectToLine(U);
+                    
                     MyFile << DataLine << endl;
 
                 }
@@ -181,7 +186,7 @@ public:
         pUpdateClients = 8, pFindClient = 16, pTranactions = 32, pManageUsers = 64,
         pRegisterLogin = 128
     };
-
+   
         
     struct stLoginRegisterRecord
     {

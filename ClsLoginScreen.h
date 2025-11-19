@@ -4,6 +4,7 @@
 #include"ClsScreen.h"
 #include"clsUser.h"
 #include"ClsMainScreen.h"
+#include"ClsUtil.h"
 using namespace std;
 class ClsLoginScreen:protected clsScreen
 {
@@ -31,6 +32,7 @@ private:
 
             cout << "Enter Password? ";
             cin >> Password;
+            //Password = clsUtil::_enCryptUserNamePassword(Password, 2);
 
             CurrentUser = clsUser::Find(Username, Password);
 
@@ -48,7 +50,7 @@ public:
         
             system("cls");
             _DrawScreenHeader("\t  Login Screen");
-           return _Login();
+            return _Login();
 
     }
 

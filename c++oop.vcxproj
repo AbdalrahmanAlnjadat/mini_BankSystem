@@ -129,13 +129,18 @@
     <ClInclude Include="ClsAddNewClientScreen.h" />
     <ClInclude Include="clsBankClient.h" />
     <ClInclude Include="ClsClientListScreen.h" />
+    <ClInclude Include="ClsCurrency.h" />
+    <ClInclude Include="ClsCurrencyCalculator.h" />
+    <ClInclude Include="ClsCurrencyMainScreen.h" />
     <ClInclude Include="clsDate.h" />
     <ClInclude Include="ClsDeleteClientsScreen.h" />
     <ClInclude Include="ClsDeleteUserScreen.h" />
     <ClInclude Include="ClsDepositScreen.h" />
     <ClInclude Include="ClsFindClientScreen.h" />
+    <ClInclude Include="ClsFindCurrency.h" />
     <ClInclude Include="ClsFindUserScreen.h" />
     <ClInclude Include="clsInputValidate.h" />
+    <ClInclude Include="ClsListCurrencies.h" />
     <ClInclude Include="ClsListUserScreen.h" />
     <ClInclude Include="ClsLoginRegister.h" />
     <ClInclude Include="ClsLoginScreen.h" />
@@ -150,11 +155,13 @@
     <ClInclude Include="ClsTransfer.h" />
     <ClInclude Include="ClsTransferLogScreen.h" />
     <ClInclude Include="ClsUpdateClientScreen.h" />
+    <ClInclude Include="ClsUpdateCurrencyRate.h" />
     <ClInclude Include="ClsUpdateUserScreen.h" />
     <ClInclude Include="clsUser.h" />
     <ClInclude Include="ClsUtil.h" />
     <ClInclude Include="ClsWithDrawScreen.h" />
     <ClInclude Include="Global.h" />
+    <ClInclude Include="InterFaceCoummunication.h" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="Clients.txt" />

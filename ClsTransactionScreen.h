@@ -1,10 +1,10 @@
 #pragma once
-#include <iostream>
-#include "clsScreen.h"
-#include "clsInputValidate.h"
-#include <iomanip>
+#include<iostream>
+#include"clsScreen.h"
+#include"clsInputValidate.h"
+#include<iomanip>
 #include"clsDepositScreen.h"
-#include "ClsWithDrawScreen.h"
+#include"ClsWithDrawScreen.h"
 #include"ClsTotalBalanceScreen.h"
 #include"ClsTransfer.h"
 #include"ClsTransferLogScreen.h"

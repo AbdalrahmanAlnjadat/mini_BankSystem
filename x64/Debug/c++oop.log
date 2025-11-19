@@ -17,7 +17,10 @@ C:\Users\user\source\repos\c++oop\c++oop\clsString.h(262,30): warning C4267: '='
 C:\Users\user\source\repos\c++oop\c++oop\clsString.h(300,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
   (compiling source file 'c++oop.cpp')
   
-C:\Users\user\source\repos\c++oop\c++oop\clsUser.h(186,12): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+C:\Users\user\source\repos\c++oop\c++oop\ClsUtil.h(79,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\clsUser.h(191,12): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
   (compiling source file 'c++oop.cpp')
       C:\Users\user\source\repos\c++oop\c++oop\clsUser.h(22,12):
       see declaration of 'clsUser::stLoginRegisterRecord'
@@ -26,9 +29,6 @@ C:\Users\user\source\repos\c++oop\c++oop\clsInputValidate.h(113,16): warning C42
   (compiling source file 'c++oop.cpp')
   
 C:\Users\user\source\repos\c++oop\c++oop\clsInputValidate.h(117,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
-  (compiling source file 'c++oop.cpp')
-  
-C:\Users\user\source\repos\c++oop\c++oop\ClsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
   (compiling source file 'c++oop.cpp')
   
 C:\Users\user\source\repos\c++oop\c++oop\clsBankClient.h(154,12): warning C4240: nonstandard extension used: access to 'clsBankClient::StTransferLogRecord' now defined to be 'public', previously it was defined to be 'private'
@@ -45,7 +45,16 @@ C:\Users\user\source\repos\c++oop\c++oop\ClsTransfer.h(43,49): warning C4244: '=
 C:\Users\user\source\repos\c++oop\c++oop\ClsTransfer.h(48,53): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
   (compiling source file 'c++oop.cpp')
   
+C:\Users\user\source\repos\c++oop\c++oop\ClsCurrency.h(28,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\ClsUpdateCurrencyRate.h(37,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
+C:\Users\user\source\repos\c++oop\c++oop\ClsCurrencyCalculator.h(17,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'c++oop.cpp')
+  
 C:\Users\user\source\repos\c++oop\c++oop\clsBankClient.h(303,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\user\source\repos\c++oop\c++oop\clsUser.h(348,1): warning C4715: 'clsUser::Save': not all control paths return a value
 C:\Users\user\source\repos\c++oop\c++oop\clsBankClient.h(333,1): warning C4715: 'clsBankClient::Withdraw': not all control paths return a value
-C:\Users\user\source\repos\c++oop\c++oop\clsUser.h(343,1): warning C4715: 'clsUser::Save': not all control paths return a value
   c++oop.vcxproj -> C:\Users\user\source\repos\c++oop\x64\Debug\c++oop.exe

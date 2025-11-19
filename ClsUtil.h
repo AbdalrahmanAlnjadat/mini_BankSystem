@@ -19,7 +19,22 @@ public:
         //Seeds the random number generator in C++, called only once
         srand((unsigned)time(NULL));
     }
+    static string _enCryptUserNamePassword(string password, int enckey) {
 
+        for (int i = 0; i < password.length(); i++) {
+            password[i] += enckey;
+
+        }
+        return password;
+    }
+    static string _deCryptUserNamePassword(string password, int enckey) {
+
+        for (int i = 0; i < password.length(); i++) {
+            password[i] -= enckey;
+
+        }
+        return password;
+    }
     static  int RandomNumber(int From, int To)
     {
         //Function to generate a random number
